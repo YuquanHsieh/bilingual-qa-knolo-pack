@@ -1,0 +1,48 @@
+{
+  "fixtureStructuralChecks": 12,
+  "ruleRetrievals": 6,
+  "verifiedReceipts": 6,
+  "tamperRejected": true,
+  "pins": {
+    "byteSha256": "882f0a9f1a70bded2481e0dca53232231d65ed036e34a4c991fb28de882d4426",
+    "stateRoot": "sha256-a8e559f4b7ee5261aebfcd10da2c53829f5eee0cfe11f2d5521365b6af1519b3"
+  },
+  "receipts": {
+    "polarity": {
+      "receiptId": "qr_27d52b236fbd412bab6ef7c2",
+      "ruleMarker": "QA-POLARITY",
+      "query": "negation",
+      "bundle": "polarity.receipt.json"
+    },
+    "quantity": {
+      "receiptId": "qr_752532181e0a4f9bb4cd7a1a",
+      "ruleMarker": "QA-QUANTITY",
+      "query": "numeric magnitudes",
+      "bundle": "quantity.receipt.json"
+    },
+    "obligation": {
+      "receiptId": "qr_849d556ec630429c99d91486",
+      "ruleMarker": "QA-OBLIGATION",
+      "query": "obligation strength",
+      "bundle": "obligation.receipt.json"
+    },
+    "timing": {
+      "receiptId": "qr_1d0d2fc93c054178bf3e5ffe",
+      "ruleMarker": "QA-TIMING",
+      "query": "deadline direction",
+      "bundle": "timing.receipt.json"
+    },
+    "terminology": {
+      "receiptId": "qr_a351fc7ea04841ed97948302",
+      "ruleMarker": "QA-TERMINOLOGY",
+      "query": "named role",
+      "bundle": "terminology.receipt.json"
+    },
+    "format": {
+      "receiptId": "qr_7e10d2b9142b4b1999873853",
+      "ruleMarker": "QA-IDENTIFIER",
+      "query": "reference identifiers",
+      "bundle": "format.receipt.json"
+    }
+  }
+}
